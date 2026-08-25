@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <ellipse cx="50" cy="115" rx="23" ry="5" fill="#000000" opacity="0.08"/>
+  <!-- legs -->
+  <rect x="40" y="90" width="8" height="20" rx="4" fill="#ffcfa3"/>
+  <rect x="52" y="90" width="8" height="20" rx="4" fill="#ffcfa3"/>
+  <!-- shoes -->
+  <rect x="36" y="106" width="15" height="10" rx="5" fill="#7c5cff"/>
+  <rect x="49" y="106" width="15" height="10" rx="5" fill="#7c5cff"/>
+  <!-- dress -->
+  <path d="M50 50 C42 50 38 54 36 62 L30 94 C30 96 32 98 34 98 L66 98 C68 98 70 96 70 94 L64 62 C62 54 58 50 50 50 Z" fill="#ff8fbf"/>
+  <path d="M35 84 L65 84 L66 92 L34 92 Z" fill="#ff77b0"/>
+  <!-- arms -->
+  <rect x="28" y="58" width="8" height="24" rx="4" fill="#ffcfa3" transform="rotate(10 32 70)"/>
+  <rect x="64" y="58" width="8" height="24" rx="4" fill="#ffcfa3" transform="rotate(-10 68 70)"/>
+  <!-- hair (golden cap, frames top and sides) -->
+  <path d="M26 44 C22 18 37 10 50 10 C63 10 78 18 74 44 C72 34 67 30 62 30 L38 30 C33 30 28 34 26 44 Z" fill="#f6c945"/>
+  <!-- pigtails -->
+  <circle cx="24" cy="34" r="8.5" fill="#f0bd33"/>
+  <circle cx="76" cy="34" r="8.5" fill="#f0bd33"/>
+  <!-- face -->
+  <circle cx="50" cy="38" r="17" fill="#ffcfa3"/>
+  <!-- bangs -->
+  <path d="M33 34 C33 23 42 18 50 18 C58 18 67 23 67 34 C60 28 56 27 50 27 C44 27 40 28 33 34 Z" fill="#f6c945"/>
+  <!-- cheeks -->
+  <circle cx="40" cy="45" r="3.2" fill="#ff9db0" opacity="0.7"/>
+  <circle cx="60" cy="45" r="3.2" fill="#ff9db0" opacity="0.7"/>
+  <!-- eyes -->
+  <circle cx="43" cy="39" r="2.3" fill="#3a2a1c"/>
+  <circle cx="57" cy="39" r="2.3" fill="#3a2a1c"/>
+  <circle cx="43.8" cy="38.2" r="0.8" fill="#fff"/>
+  <circle cx="57.8" cy="38.2" r="0.8" fill="#fff"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#6b5636" stroke-width="1.7">
+    <circle cx="43" cy="39" r="4.6"/>
+    <circle cx="57" cy="39" r="4.6"/>
+    <path d="M47.6 39 Q50 37.5 52.4 39"/>
+    <path d="M38.4 38 L34 36.5"/>
+    <path d="M61.6 38 L66 36.5"/>
+  </g>
+  <!-- smile -->
+  <path d="M46 47 Q50 50.5 54 47" stroke="#a3583e" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- bow -->
+  <path d="M50 14 l-7 -4 l0 8 z" fill="#ff5f9e"/>
+  <path d="M50 14 l7 -4 l0 8 z" fill="#ff5f9e"/>
+  <circle cx="50" cy="14" r="2.4" fill="#ff3d86"/>
+</svg>

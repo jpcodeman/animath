@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <g transform="translate(100 0) scale(-1 1)">
+    <ellipse cx="50" cy="115" rx="22" ry="5" fill="#000000" opacity="0.08"/>
+    <!-- back leg -->
+    <rect x="52" y="90" width="8" height="20" rx="4" fill="#e0b487"/>
+    <rect x="48" y="106" width="16" height="10" rx="5" fill="#6a4de0"/>
+    <!-- front leg -->
+    <rect x="42" y="90" width="8" height="20" rx="4" fill="#ffcfa3"/>
+    <rect x="33" y="106" width="17" height="10" rx="5" fill="#7c5cff"/>
+    <!-- dress (profile) -->
+    <path d="M52 50 C46 50 42 54 41 62 L36 94 C36 96 38 98 40 98 L64 98 C66 98 68 96 68 94 L64 62 C62 54 58 50 52 50 Z" fill="#ff8fbf"/>
+    <!-- front arm -->
+    <rect x="40" y="58" width="8" height="26" rx="4" fill="#ffcfa3" transform="rotate(8 44 70)"/>
+    <!-- hair length down the back -->
+    <path d="M58 30 C70 38 70 56 62 62 L56 62 C63 54 62 40 54 32 Z" fill="#eab72f"/>
+    <!-- head hair cap -->
+    <path d="M30 38 C28 18 43 11 54 14 C67 17 72 30 69 44 C66 34 60 31 54 31 C45 30 37 31 30 38 Z" fill="#f6c945"/>
+    <!-- pigtail at back -->
+    <circle cx="69" cy="43" r="8" fill="#f0bd33"/>
+    <!-- face -->
+    <circle cx="46" cy="39" r="16" fill="#ffcfa3"/>
+    <!-- ear -->
+    <circle cx="53" cy="41" r="3" fill="#ffcfa3"/>
+    <!-- bangs (front fringe) -->
+    <path d="M31 38 C31 26 41 21 50 22 C57 23 61 28 61 34 C54 29 47 29 41 30 C36 31 33 34 31 38 Z" fill="#f6c945"/>
+    <!-- nose -->
+    <path d="M31 40 q-3 2 0 4.2" stroke="#e6a877" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- eye -->
+    <circle cx="40" cy="40" r="2.5" fill="#3a2a1c"/>
+    <circle cx="40.8" cy="39.2" r="0.8" fill="#fff"/>
+    <!-- glasses -->
+    <g fill="none" stroke="#6b5636" stroke-width="1.7">
+      <circle cx="40" cy="40" r="5"/>
+      <path d="M45 39 L53 38"/>
+      <path d="M35 41 q-3 0 -4 1"/>
+    </g>
+    <!-- cheek -->
+    <circle cx="38" cy="46" r="3" fill="#ff9db0" opacity="0.7"/>
+    <!-- smile -->
+    <path d="M36 47 Q41 51 46 48" stroke="#a3583e" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- bow at back -->
+    <path d="M60 22 l7 -3 l1 8 z" fill="#ff5f9e"/>
+    <circle cx="60" cy="24" r="2.4" fill="#ff3d86"/>
+  </g>
+</svg>

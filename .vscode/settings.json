@@ -1,0 +1,6 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        ".venv-icons/bin/pip": true,
+        ".venv-icons/bin/python": true
+    }
+}

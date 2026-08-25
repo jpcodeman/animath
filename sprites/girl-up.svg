@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <ellipse cx="50" cy="115" rx="23" ry="5" fill="#000000" opacity="0.08"/>
+  <!-- legs -->
+  <rect x="40" y="90" width="8" height="20" rx="4" fill="#ffcfa3"/>
+  <rect x="52" y="90" width="8" height="20" rx="4" fill="#ffcfa3"/>
+  <!-- shoes -->
+  <rect x="36" y="106" width="15" height="10" rx="5" fill="#6a4de0"/>
+  <rect x="49" y="106" width="15" height="10" rx="5" fill="#6a4de0"/>
+  <!-- dress (back) -->
+  <path d="M50 50 C42 50 38 54 36 62 L30 94 C30 96 32 98 34 98 L66 98 C68 98 70 96 70 94 L64 62 C62 54 58 50 50 50 Z" fill="#ff77b0"/>
+  <!-- arms -->
+  <rect x="28" y="58" width="8" height="24" rx="4" fill="#ffcfa3" transform="rotate(10 32 70)"/>
+  <rect x="64" y="58" width="8" height="24" rx="4" fill="#ffcfa3" transform="rotate(-10 68 70)"/>
+  <!-- hair (back of head, fuller, golden) -->
+  <circle cx="50" cy="34" r="23" fill="#f6c945"/>
+  <path d="M29 34 C29 52 34 60 40 64 L60 64 C66 60 71 52 71 34 Z" fill="#eab72f"/>
+  <!-- pigtails -->
+  <circle cx="26" cy="34" r="9" fill="#f6c945"/>
+  <circle cx="74" cy="34" r="9" fill="#f6c945"/>
+  <!-- little hair swirl detail -->
+  <path d="M42 24 Q50 20 58 24" stroke="#eab72f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <!-- bow -->
+  <path d="M50 20 l-8 -4 l0 9 z" fill="#ff5f9e"/>
+  <path d="M50 20 l8 -4 l0 9 z" fill="#ff5f9e"/>
+  <circle cx="50" cy="20" r="2.8" fill="#ff3d86"/>
+</svg>
