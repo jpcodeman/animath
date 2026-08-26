@@ -541,4 +541,11 @@ button {
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+/* ---------- Fast-fact modal (shown on a wrong answer) ---------- */
+.fact-card { text-align: center; }
+.fact-emoji { font-size: 3rem; line-height: 1; }
+.fact-title { font-weight: 700; font-size: 1.4rem; margin: 6px 0 8px; }
+.fact-body { color: var(--ink-soft); font-size: 1.12rem; line-height: 1.5; margin-bottom: 18px; }
+.fact-body b { color: var(--ink); }
+
 .hidden { display: none !important; }

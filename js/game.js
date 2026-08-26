@@ -516,6 +516,46 @@
     }
   }
 
+  // 4th-grade fast-fact strategies (from the classroom sheet), shown on a wrong
+  // answer. n is the level's number, k is the 1–10 factor from the problem.
+  function factFor(n, k) {
+    const ans = n * k;
+    const t = (title, body) => ({ title, body });
+    switch (n) {
+      case 1: return t('The 1s — identity!', 'Anything times 1 is itself. So <b>1 × ' + k + ' = ' + k + '</b>.');
+      case 2: return t('The 2s — doubles!', 'Times 2 is just double it: <b>2 × ' + k + ' = ' + k + ' + ' + k + ' = ' + ans + '</b>.');
+      case 3: return t('The 3s — double, add one more!', '<b>3 × ' + k + '</b>: double ' + k + ' (' + (2 * k) + '), then add one more ' + k + ' → <b>' + ans + '</b>.');
+      case 4: return t('The 4s — double the double!', '<b>4 × ' + k + '</b>: double ' + k + ' is ' + (2 * k) + ', then double again → <b>' + ans + '</b>.');
+      case 5: return t('The 5s — skip count by 5!', 'The answers end in 0 or 5. <b>5 × ' + k + ' = ' + ans + '</b>.');
+      case 6: return t('The 6s — five, plus one more group!', '<b>6 × ' + k + '</b>: 5 × ' + k + ' = ' + (5 * k) + ', then add one more ' + k + ' → <b>' + ans + '</b>.');
+      case 7: return t('The 7s — five and two, then add!', '<b>7 × ' + k + '</b>: 5 × ' + k + ' = ' + (5 * k) + ', and 2 × ' + k + ' = ' + (2 * k) + ', add them → <b>' + ans + '</b>.');
+      case 8: return t('The 8s — almost there!', 'You already know most 8s from the other tables. <b>8 × ' + k + ' = ' + ans + '</b>. (Keep practicing 8 × 8 = 64!)');
+      case 9: return t('The 9s — ten, take one away!', '<b>9 × ' + k + '</b>: 10 × ' + k + ' = ' + (10 * k) + ', then take away one ' + k + ' → <b>' + ans + '</b>.');
+      case 10: return t('The 10s — add a zero!', 'Just put a 0 after it: <b>10 × ' + k + ' = ' + ans + '</b>.');
+      case 11: return k < 10
+        ? t('The 11s — same digit twice!', 'Write the digit twice: <b>11 × ' + k + ' = ' + ('' + k + k) + '</b>.')
+        : t('The 11s!', '<b>11 × 10 = 110</b>. (And memorize 11 × 11 = 121 and 11 × 12 = 132.)');
+      case 12: return t('The 12s — ten and two, then add!', '<b>12 × ' + k + '</b>: 10 × ' + k + ' = ' + (10 * k) + ', and 2 × ' + k + ' = ' + (2 * k) + ', add → <b>' + ans + '</b>.');
+      default: return t('Keep going!', '<b>' + n + ' × ' + k + ' = ' + ans + '</b>.');
+    }
+  }
+
+  function showFact(n, k) {
+    document.querySelectorAll('.fact-overlay').forEach(o => o.remove());
+    const f = factFor(n, k);
+    const overlay = el('div', 'overlay fact-overlay');
+    const modal = el('div', 'modal fact-card');
+    modal.appendChild(el('div', 'fact-emoji', '💡'));
+    modal.appendChild(el('div', 'fact-title', f.title));
+    modal.appendChild(el('div', 'fact-body', f.body));
+    const ok = el('button', 'btn green', 'Got it! 👍');
+    ok.addEventListener('click', () => overlay.remove());
+    modal.appendChild(ok);
+    overlay.appendChild(modal);
+    overlay.addEventListener('click', (e) => { if (e.target === overlay) overlay.remove(); });
+    document.body.appendChild(overlay);
+  }
+
   // ---- Math problem modal ----
   function openProblem(session, animal, onSolved, onClose) {
     const lvl = session.lvl;
@@ -554,6 +594,7 @@
           feedback.className = 'feedback try';
           feedback.textContent = pick(['Try again! You can do it! 💪', 'Almost — keep going!', 'Nearly there!']);
           Music.buzz();
+          showFact(lvl, other);
         }
       });
       opts.appendChild(btn);
