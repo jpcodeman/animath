@@ -182,10 +182,18 @@
   function startLevel(lvl) {
     firstInteraction();
     const variety = Math.min(lvl, ANIMALS.length);
+    const pool = ANIMALS.slice(0, variety);
 
-    // 10 animals to hide, cycling through this level's variety.
+    // Fill 10 tiles from this level's variety. If there are more varieties than
+    // tiles (levels 11–12), pick 10 at random so every animal can appear;
+    // otherwise show each variety at least once and fill the rest randomly.
     const animalList = [];
-    for (let i = 0; i < ANIMALS_PER_LEVEL; i++) animalList.push(ANIMALS[i % variety]);
+    if (variety >= ANIMALS_PER_LEVEL) {
+      animalList.push(...shuffle(pool.slice()).slice(0, ANIMALS_PER_LEVEL));
+    } else {
+      animalList.push(...pool);
+      while (animalList.length < ANIMALS_PER_LEVEL) animalList.push(pool[rand(variety)]);
+    }
     shuffle(animalList);
 
     // The girl starts in the bottom-left corner.
