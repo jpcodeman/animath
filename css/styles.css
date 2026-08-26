@@ -72,6 +72,10 @@ button {
   font-size: 1.5rem;
   box-shadow: var(--shadow);
   z-index: 60;
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 0;
+  line-height: 1;
   display: grid; place-items: center;
 }
 
@@ -497,6 +501,12 @@ button {
   gap: 6px;
 }
 .dpad button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  line-height: 1;
   font-size: calc(var(--btn) * 0.5);
   background: #fff;
   border-radius: calc(var(--btn) * 0.32);
