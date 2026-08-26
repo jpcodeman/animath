@@ -88,7 +88,7 @@
       const card = el('button', 'level-card tint' + (lvl % 5));
       if (beats.length) card.appendChild(el('div', 'star-badge', '⭐ ' + beats.length));
       card.appendChild(el('div', 'lvl-num', String(lvl)));
-      card.appendChild(el('div', 'lvl-range', 'up to ' + lvl + '×' + lvl));
+      card.appendChild(el('div', 'lvl-range', lvl + '× table'));
       const variety = ANIMALS.slice(0, lvl).map(a => a.emoji).slice(0, 6).join(' ');
       card.appendChild(el('div', 'lvl-animals', variety + (lvl > 6 ? ' …' : '')));
       card.appendChild(el('div', 'lvl-beats', beats.length ? 'beaten ' + beats.length + '×' : 'not yet beaten'));
@@ -248,7 +248,7 @@
     header.appendChild(back);
     header.appendChild(el('h2', null, 'Level ' + lvl));
     header.appendChild(el('div', 'spacer'));
-    header.appendChild(el('div', 'lvl-range', 'up to ' + lvl + '×' + lvl));
+    header.appendChild(el('div', 'lvl-range', lvl + '× table'));
     screen.appendChild(header);
     session.headerEl = header;
 
@@ -519,9 +519,11 @@
   // ---- Math problem modal ----
   function openProblem(session, animal, onSolved, onClose) {
     const lvl = session.lvl;
-    const a = 1 + rand(lvl);
-    const b = 1 + rand(lvl);
-    const answer = a * b;
+    // One side is always this level's number; the other is 1–10 (the N× table).
+    const other = 1 + rand(10);
+    const a = rand(2) ? lvl : other;
+    const b = a === lvl ? other : lvl;
+    const answer = lvl * other;
 
     const overlay = el('div', 'overlay');
     const modal = el('div', 'modal');

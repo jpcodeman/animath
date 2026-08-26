@@ -1,6 +1,6 @@
 /* Animath service worker — offline caching for the PWA.
    Bump CACHE whenever you change the app so devices pick up the new version. */
-const CACHE = 'animath-v13';
+const CACHE = 'animath-v14';
 const ASSETS = [
   './',
   './index.html',
